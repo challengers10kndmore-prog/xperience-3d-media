@@ -1,1 +1,1296 @@
-{"version":1,"generated_at":"1970-01-01T00:00:00.000Z","maintenance":{"enabled":false,"message":null},"data":{"site_settings":null,"projects":[],"brands":[],"section_media":[],"testimonials":[],"services":[],"faqs":[],"before_after":[]}}
+{
+ "version": 1,
+ "generated_at": "2026-12-05T22:01:55.213Z",
+ "maintenance": {
+  "enabled": false,
+  "message": null
+ },
+ "data": {
+  "site_settings": {
+   "id": 1,
+   "hero_headline": "Form, lit and rendered to sell.",
+   "hero_sub": "I'm Daniel Ogbeifun Osewe. I craft clean-topology 3D models, photoreal product CGI, architectural interiors and 3D commercials built to sell before anything is manufactured.",
+   "hero_cta_primary": "Explore the 3D reel",
+   "hero_cta_secondary": "Start a 3D project",
+   "credit_line": "An Xperience 3D production · Founded by Daniel Ogbeifun Osewe",
+   "tagline": "MODEL · LIGHT · RENDER",
+   "contact_email": "challengers10kndmore@gmail.com",
+   "whatsapp": null,
+   "seo_title": "Xperience 3D | 3D Modeling, Product CGI & Architectural Visualization by Daniel Ogbeifun Osewe",
+   "seo_description": "Photorealistic 3D product renders, architectural interiors, automotive CGI and 3D commercials by Daniel Ogbeifun Osewe at Xperience 3D.",
+   "og_image_url": "/media/posters/05-svj-unleashed.jpg",
+   "maintenance": false,
+   "maintenance_message": "Rendering a few final frames. Back very soon.",
+   "stats": [
+    {
+     "key": "renders",
+     "label": "4K CGI deliverables",
+     "value": 40,
+     "suffix": "+"
+    },
+    {
+     "key": "industries",
+     "label": "3D verticals",
+     "value": 6,
+     "suffix": ""
+    },
+    {
+     "key": "turnaround",
+     "label": "Avg. turnaround",
+     "value": 4,
+     "suffix": " days"
+    },
+    {
+     "key": "rating",
+     "label": "Client satisfaction",
+     "value": 100,
+     "suffix": "%"
+    }
+   ],
+   "tools": [
+    {
+     "name": "Blender",
+     "group": "modeling"
+    },
+    {
+     "name": "Cinema 4D",
+     "group": "modeling"
+    },
+    {
+     "name": "Substance 3D",
+     "group": "modeling"
+    },
+    {
+     "name": "Three.js",
+     "group": "modeling"
+    },
+    {
+     "name": "ZBrush",
+     "group": "modeling"
+    },
+    {
+     "name": "Cycles",
+     "group": "rendering"
+    },
+    {
+     "name": "Octane",
+     "group": "rendering"
+    },
+    {
+     "name": "After Effects",
+     "group": "rendering"
+    },
+    {
+     "name": "DaVinci Resolve",
+     "group": "rendering"
+    },
+    {
+     "name": "Unreal Engine",
+     "group": "rendering"
+    }
+   ],
+   "copy": {
+    "faq": {
+     "headline": "3D production FAQs."
+    },
+    "proof": {
+     "headline": "Buyers don't hire a render button. They hire realism that converts."
+    },
+    "crafts": {
+     "ai": "Hard-surface product models, exploded hardware assemblies, luxury packaging and print-ready CAD built with clean quad topology.",
+     "editing": "Photoreal architectural interiors, automotive CGI, smart-lighting studies and full 3D commercial direction ready for broadcast and web.",
+     "headline": "Two crafts. One pipeline."
+    },
+    "finale": {
+     "cta": "Start a 3D project",
+     "headline": "Have a product, space or concept? Let's render it real."
+    },
+    "library": {
+     "sub": "Spin the studio ring or filter by discipline, industry and format.",
+     "headline": "The 3D archive."
+    },
+    "premium": {
+     "sub": "Flagship commercials, product breakdowns and architectural lighting studies with full technical specs.",
+     "headline": "Selected 3D work."
+    },
+    "process": {
+     "steps": [
+      {
+       "text": "Send product photos, CAD drawings, floor plans or dimensions. We lock angles, scale and deliverable formats up front.",
+       "title": "Brief & references"
+      },
+      {
+       "text": "Clean quad geometry modeled to real-world scale. You approve silhouettes and camera framing in clay before shading starts.",
+       "title": "Blockout & topology"
+      },
+      {
+       "text": "Physically based glass, brushed aluminum, walnut wood, marble, leather stitching and custom foil labels built for close-ups.",
+       "title": "Shaders & materials"
+      },
+      {
+       "text": "Calibrated studio softboxes, architectural Kelvin profiles or dynamic camera paths rendered in Cycles with natural depth.",
+       "title": "Lighting & animation"
+      },
+      {
+       "text": "Color-finished 4K stills, ready-to-run MP4 commercials, and organized .blend, .glb, .fbx or .stl source files.",
+       "title": "Grade & delivery"
+      }
+     ],
+     "headline": "From reference to 4K render, in five passes."
+    },
+    "toolkit": {
+     "sub": "Precision modeling and PBR texturing on the left, cinema-grade rendering and compositing on the right.",
+     "headline": "The 3D pipeline."
+    },
+    "services": {
+     "headline": "3D production offers."
+    },
+    "manifesto": {
+     "text": "A 3D render is only as strong as its geometry.\nLighting exposes every shortcut.\nMaterials decide whether buyers believe it.\nClean topology underneath. Photoreal cinema on top.\nThis is Xperience 3D."
+    },
+    "beforeAfter": {
+     "sub": "Drag across to compare underlying geometry and edge topology against the final lit 4K render.",
+     "headline": "Mesh in. Photoreal out."
+    }
+   },
+   "updated_at": "2026-12-05T21:55:27.219537+00:00",
+   "layout": {},
+   "hero_cues": {
+    "loop": {
+     "cuts": [
+      {
+       "at": 6.667,
+       "to": "S4",
+       "from": "S3",
+       "type": "sparkle"
+      },
+      {
+       "at": 14.083,
+       "to": "S5",
+       "from": "S4",
+       "type": "sparkle"
+      },
+      {
+       "at": 21.5,
+       "to": "S6",
+       "from": "S5",
+       "type": "sparkle"
+      },
+      {
+       "at": 28.917,
+       "to": "S7",
+       "from": "S6",
+       "type": "sparkle"
+      },
+      {
+       "at": 36.333,
+       "to": "S3",
+       "from": "S7",
+       "type": "sparkle"
+      }
+     ],
+     "cards": [
+      {
+       "at": 0.8,
+       "slot": 1
+      },
+      {
+       "at": 2.6,
+       "slot": 2
+      },
+      {
+       "at": 4.4,
+       "slot": 3
+      },
+      {
+       "at": 7.4,
+       "slot": 1
+      },
+      {
+       "at": 10.4,
+       "slot": 2
+      },
+      {
+       "at": 13.4,
+       "slot": 3
+      },
+      {
+       "at": 15.2,
+       "slot": 1
+      },
+      {
+       "at": 18.2,
+       "slot": 2
+      },
+      {
+       "at": 21.2,
+       "slot": 3
+      },
+      {
+       "at": 22.4,
+       "slot": 1
+      },
+      {
+       "at": 25.4,
+       "slot": 2
+      },
+      {
+       "at": 28.4,
+       "slot": 3
+      },
+      {
+       "at": 29.6,
+       "slot": 1
+      },
+      {
+       "at": 32.6,
+       "slot": 2
+      },
+      {
+       "at": 35.6,
+       "slot": 3
+      }
+     ],
+     "headline": [
+      {
+       "at": 0,
+       "state": "docked"
+      }
+     ],
+     "cardRules": "Each cue brings the NEXT featured project into that slot (cycle through all featured). Slots 1-3 form a floating 3D arrangement inside zones.gallery. New cards fly in from depth with a light sweep; hold new arrivals until 0.4 s after a cut so they land just as the sparkle clears; slide away from active intrusions.",
+     "characters": [
+      {
+       "to": 6.667,
+       "from": 0,
+       "shot": "S3",
+       "zone": "leftLane",
+       "action": "presents toward the gallery",
+       "outfit": "signature"
+      },
+      {
+       "to": 14.083,
+       "from": 6.667,
+       "shot": "S4",
+       "zone": "floor",
+       "action": "walkers cross left to right, passing behind the gallery",
+       "outfit": "phid-hoodie + street-editor"
+      },
+      {
+       "to": 21.5,
+       "from": 14.083,
+       "shot": "S5",
+       "zone": "rightLane",
+       "action": "impossible lean / freeze, then sunglasses",
+       "outfit": "director"
+      },
+      {
+       "to": 28.917,
+       "from": 21.5,
+       "shot": "S6",
+       "zone": "leftLane",
+       "action": "floats cross-legged, turns upside down",
+       "outfit": "heritage"
+      },
+      {
+       "to": 36.333,
+       "from": 28.917,
+       "shot": "S7",
+       "zone": "rightLane",
+       "action": "finger-frame and camera flash toward the gallery",
+       "outfit": "future"
+      },
+      {
+       "to": 37.083,
+       "from": 36.333,
+       "shot": "S3",
+       "zone": "leftLane",
+       "action": "loop seam",
+       "outfit": "signature"
+      }
+     ],
+     "intrusions": [
+      {
+       "to": 17.2,
+       "from": 14.9,
+       "note": "Director's lean reaches into the gallery's right edge: slide the cards ~6% left and shrink 4%",
+       "side": "right"
+      },
+      {
+       "to": 27.1,
+       "from": 25.4,
+       "note": "Upside-down float reaches the gallery's left edge: slide the cards ~5% right",
+       "side": "left"
+      },
+      {
+       "to": 31.7,
+       "from": 28.9,
+       "note": "Finger-frame hands reach the gallery's right edge: slide the cards ~5% left",
+       "side": "right"
+      }
+     ]
+    },
+    "intro": {
+     "cards": [],
+     "flashes": [
+      {
+       "at": 1.05,
+       "note": "Lightning strike: optional 120 ms screen shake on the page chrome",
+       "type": "impact"
+      },
+      {
+       "at": 15,
+       "note": "Coin burst peak",
+       "type": "burst"
+      }
+     ],
+     "headline": [
+      {
+       "at": 4.4,
+       "note": "He has landed and is rising, centred; show the headline large in the empty left 35% of the frame",
+       "state": "large-left"
+      },
+      {
+       "at": 8.2,
+       "note": "Coin flip starts; the camera moves in, so clear the frame",
+       "state": "fade-out"
+      },
+      {
+       "at": 15.3,
+       "note": "Coin burst: the headline re-enters docked top-left (zones.headline) and stays docked for the loop",
+       "state": "docked"
+      }
+     ]
+    },
+    "notes": "Times in seconds. intro = hero-intro (15.83 s, plays once). loop = hero-loop (37.08 s, seamless). The intro's last frame equals the loop's first frame: switch at the intro's end with no crossfade. Zones are fractions of the 16:9 frame. Work cards only ever render inside zones.gallery, above the video.",
+    "zones": {
+     "nav": {
+      "h": 0.1,
+      "w": 1,
+      "x": 0,
+      "y": 0
+     },
+     "floor": {
+      "h": 0.36,
+      "w": 1,
+      "x": 0,
+      "y": 0.64
+     },
+     "gallery": {
+      "h": 0.42,
+      "w": 0.46,
+      "x": 0.27,
+      "y": 0.2
+     },
+     "headline": {
+      "h": 0.07,
+      "w": 0.37,
+      "x": 0.03,
+      "y": 0.11
+     },
+     "leftLane": {
+      "h": 0.44,
+      "w": 0.25,
+      "x": 0,
+      "y": 0.2
+     },
+     "rightLane": {
+      "h": 0.44,
+      "w": 0.25,
+      "x": 0.75,
+      "y": 0.2
+     }
+    },
+    "mobile": {
+     "loop": "hero-idle-loop-phone-9x16 (6.92 s seamless; this rotated version replaces the earlier phone idle file)",
+     "cards": "One card at a time in the mobile gallery, a new one every 3 s, starting 0.8 s into the idle loop.",
+     "intro": "hero-intro-phone-9x16 (15.83 s; centre crop; its last frame equals hero-idle-loop-phone-9x16's first frame)",
+     "gallery": {
+      "h": 0.3,
+      "w": 0.88,
+      "x": 0.06,
+      "y": 0.14
+     },
+     "headline": [
+      {
+       "at": 4.4,
+       "state": "top"
+      },
+      {
+       "at": 8.2,
+       "state": "fade-out"
+      },
+      {
+       "at": 15.3,
+       "state": "docked-top"
+      }
+     ]
+    },
+    "version": 1,
+    "durations": {
+     "loop": 37.083,
+     "intro": 15.833
+    }
+   }
+  },
+  "projects": [
+   {
+    "id": "c2b95d34-4ac6-49ac-a1bf-73b4459a123e",
+    "title": "SVJ Unleashed",
+    "slug": "svj-unleashed",
+    "discipline": "rendering",
+    "category": "automotive",
+    "subcategory": null,
+    "aspect_ratio": "16:9",
+    "duration_s": 14.5,
+    "description": "High-speed automotive CGI commercial transitioning from misty snow-lined alpine asphalt into a high-contrast LED-lit tunnel with realistic clearcoat reflections and taillight emissives.",
+    "brief": "Create a dramatic automotive launch teaser combining cold exterior mountain atmosphere with high-speed tunnel lighting.",
+    "role": "3D scene assembly, car paint & carbon shaders, camera rigging, lighting & Cycles rendering",
+    "result": "Cinema-ready 1080p/4K automotive commercial showcasing reflections, motion blur and atmospheric depth.",
+    "tools": [
+     "Blender",
+     "Cycles",
+     "After Effects",
+     "DaVinci Resolve"
+    ],
+    "brand_id": null,
+    "is_featured": true,
+    "is_premium": true,
+    "premium_order": 1,
+    "is_xperience_original": true,
+    "sort_order": 1,
+    "published": true,
+    "video_url": "/media/3d-samples/05-svj-unleashed.mp4",
+    "poster_url": "/media/posters/05-svj-unleashed.jpg",
+    "teaser_url": "/media/previews/05-svj-unleashed.mp4",
+    "full_video_url": null,
+    "source_url": "https://drive.google.com/file/d/17FHBVkCryCA-97rReMv2CwIy0Wpajb3n/view?usp=sharing",
+    "caption": "Matte-black supercar alpine highway and LED-lit tunnel CGI commercial.",
+    "show_caption": false,
+    "cover_url": null,
+    "og_url": null,
+    "model_glb_url": null,
+    "wireframe_url": "/media/breakdowns/05-svj-unleashed-wire.jpg",
+    "clay_url": null,
+    "poly_count": "285,000 quads",
+    "render_engine": "Blender Cycles",
+    "delivery_formats": [
+     ".blend",
+     ".fbx",
+     "4K MP4",
+     "EXR passes"
+    ],
+    "lighting_preset": "rim",
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:22.669297+00:00",
+    "updated_at": "2026-12-05T21:55:22.669297+00:00"
+   },
+   {
+    "id": "233c8893-a7ab-4678-99a8-64ccd10a3641",
+    "title": "AURA X1 — Acoustic Breakdown",
+    "slug": "aura-x1-exploded-headphones",
+    "discipline": "modeling",
+    "category": "product-viz",
+    "subcategory": null,
+    "aspect_ratio": "16:9",
+    "duration_s": 18.8,
+    "description": "Hard-surface industrial 3D modeling and exploded-view product commercial highlighting internal speaker drivers, CNC aluminum yokes, acoustic mesh and hand-stitched memory-foam cushions.",
+    "brief": "Reveal the internal audio engineering inside flagship over-ear headphones without needing physical prototypes.",
+    "role": "Hard-surface modeling, internal component engineering, PBR shaders, exploded-view animation & lighting",
+    "result": "18.8s commercial breakdown built for product launch pages, Amazon A+ modules and paid social.",
+    "tools": [
+     "Blender",
+     "Substance 3D",
+     "Cycles",
+     "After Effects"
+    ],
+    "brand_id": null,
+    "is_featured": true,
+    "is_premium": true,
+    "premium_order": 2,
+    "is_xperience_original": true,
+    "sort_order": 2,
+    "published": true,
+    "video_url": "/media/3d-samples/02-aura-x1.mp4",
+    "poster_url": "/media/posters/02-aura-x1.jpg",
+    "teaser_url": "/media/previews/02-aura-x1.mp4",
+    "full_video_url": null,
+    "source_url": "https://drive.google.com/file/d/1KnqvWYjWB6HWPk0mGbqFfjRsRZdvnB9q/view?usp=sharing",
+    "caption": "Exploded-view wireless headphones revealing precision acoustic drivers and stitched leather.",
+    "show_caption": false,
+    "cover_url": null,
+    "og_url": null,
+    "model_glb_url": null,
+    "wireframe_url": null,
+    "clay_url": null,
+    "poly_count": "94,600 quads",
+    "render_engine": "Blender Cycles",
+    "delivery_formats": [
+     ".blend",
+     ".glb",
+     ".fbx",
+     "4K PNG",
+     "MP4"
+    ],
+    "lighting_preset": "studio",
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:22.669297+00:00",
+    "updated_at": "2026-12-05T21:55:22.669297+00:00"
+   },
+   {
+    "id": "ba76cf08-b98b-459e-87ed-6e04e2a523a0",
+    "title": "THE MONARCH — Architectural Kitchen",
+    "slug": "the-monarch-kitchen-archviz",
+    "discipline": "rendering",
+    "category": "archviz",
+    "subcategory": null,
+    "aspect_ratio": "16:9",
+    "duration_s": 25,
+    "description": "Photorealistic luxury residential kitchen visualization featuring custom walnut millwork, waterfall Calacatta marble island, brass fixtures, pendant globe illumination and integrated wine wall.",
+    "brief": "Present a bespoke luxury kitchen renovation to stakeholders with realistic millwork, stone veining and warm evening ambiance.",
+    "role": "Interior architectural modeling, wood/stone PBR shading, warm pendant lighting & cinematic camera sweep",
+    "result": "25s full-interior walkthrough enabling client sign-off on finishes before fabrication.",
+    "tools": [
+     "Blender",
+     "Cycles",
+     "Substance 3D",
+     "DaVinci Resolve"
+    ],
+    "brand_id": null,
+    "is_featured": true,
+    "is_premium": true,
+    "premium_order": 3,
+    "is_xperience_original": false,
+    "sort_order": 3,
+    "published": true,
+    "video_url": "/media/3d-samples/03-the-monarch.mp4",
+    "poster_url": "/media/posters/03-the-monarch.jpg",
+    "teaser_url": "/media/previews/03-the-monarch.mp4",
+    "full_video_url": null,
+    "source_url": "https://drive.google.com/file/d/1K7LoccGGx6i8llhWyANWZzUkA0z96T12/view?usp=sharing",
+    "caption": "Bespoke walnut, veined marble island and backlit wine cellar interior visualization.",
+    "show_caption": false,
+    "cover_url": null,
+    "og_url": null,
+    "model_glb_url": null,
+    "wireframe_url": "/media/breakdowns/03-the-monarch-wire.jpg",
+    "clay_url": null,
+    "poly_count": "198,400 quads",
+    "render_engine": "Blender Cycles",
+    "delivery_formats": [
+     ".blend",
+     ".fbx",
+     "4K Stills",
+     "MP4"
+    ],
+    "lighting_preset": "sunset",
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:22.669297+00:00",
+    "updated_at": "2026-12-05T21:55:22.669297+00:00"
+   },
+   {
+    "id": "b9b1ca3d-629c-4a28-9d26-d1d77aa3bfcf",
+    "title": "LUMINA — Smart Lighting Study",
+    "slug": "lumina-architectural-lighting",
+    "discipline": "rendering",
+    "category": "lighting-studies",
+    "subcategory": null,
+    "aspect_ratio": "16:9",
+    "duration_s": 30,
+    "description": "Interactive-style architectural lighting demonstration showing Kelvin temperature transitions, recessed ceiling fixtures, fluted timber cabinetry and linear brass pendant dispersion.",
+    "brief": "Demonstrate multiple residential smart-lighting presets (including 2700K Dinner Mode) inside a refined dining interior.",
+    "role": "Interior modeling, IES physical light profiles, multi-state lighting animation & HUD motion graphics",
+    "result": "30s client presentation film making abstract lighting control specs immediately visible.",
+    "tools": [
+     "Blender",
+     "Cycles",
+     "After Effects"
+    ],
+    "brand_id": null,
+    "is_featured": true,
+    "is_premium": true,
+    "premium_order": 4,
+    "is_xperience_original": true,
+    "sort_order": 4,
+    "published": true,
+    "video_url": "/media/3d-samples/04-lumina-lighting.mp4",
+    "poster_url": "/media/posters/04-lumina-lighting.jpg",
+    "teaser_url": "/media/previews/04-lumina-lighting.mp4",
+    "full_video_url": null,
+    "source_url": "https://drive.google.com/file/d/1VUf-17_Y-Pw7Enn4e_JdXXNHebF1OSpX/view?usp=sharing",
+    "caption": "Calibrated 2700K architectural smart-lighting scenes with real-time load telemetry.",
+    "show_caption": false,
+    "cover_url": null,
+    "og_url": null,
+    "model_glb_url": null,
+    "wireframe_url": "/media/breakdowns/04-lumina-lighting-wire.jpg",
+    "clay_url": null,
+    "poly_count": "164,000 quads",
+    "render_engine": "Blender Cycles (IES)",
+    "delivery_formats": [
+     ".blend",
+     "4K Stills",
+     "MP4"
+    ],
+    "lighting_preset": "sunset",
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:22.669297+00:00",
+    "updated_at": "2026-12-05T21:55:22.669297+00:00"
+   },
+   {
+    "id": "56826fae-aed1-4957-83c1-cd2f04212c75",
+    "title": "NOIR 01 — Extrait de Parfum",
+    "slug": "noir-01-luxury-perfume",
+    "discipline": "modeling",
+    "category": "luxury-goods",
+    "subcategory": null,
+    "aspect_ratio": "16:9",
+    "duration_s": 12,
+    "description": "Luxury fragrance product visualization focusing on thick optical glass refraction, fluted metallic cap geometry, subtle gold-foil border speculars and dramatic low-key rim lighting.",
+    "brief": "Deliver a luxury fragrance commercial reveal matching high-end studio tabletop photography without shoot logistics.",
+    "role": "Precision bottle modeling, glass/liquid refraction shaders, UV foil label mapping & studio lighting",
+    "result": "12s flagship hero spot ideal for e-commerce launches and luxury social ads.",
+    "tools": [
+     "Blender",
+     "Cycles",
+     "Substance 3D"
+    ],
+    "brand_id": null,
+    "is_featured": true,
+    "is_premium": true,
+    "premium_order": 5,
+    "is_xperience_original": true,
+    "sort_order": 5,
+    "published": true,
+    "video_url": "/media/3d-samples/01-noir-perfume.mp4",
+    "poster_url": "/media/posters/01-noir-perfume.jpg",
+    "teaser_url": "/media/previews/01-noir-perfume.mp4",
+    "full_video_url": null,
+    "source_url": "https://drive.google.com/file/d/16cHfFf-_j4DAvBLALjgmTZ5EeWnLJlXc/view?usp=sharing",
+    "caption": "Refractive dark amber flacon, fluted brushed-gold cap and embossed foil packaging CGI.",
+    "show_caption": false,
+    "cover_url": null,
+    "og_url": null,
+    "model_glb_url": null,
+    "wireframe_url": null,
+    "clay_url": null,
+    "poly_count": "42,800 quads",
+    "render_engine": "Blender Cycles",
+    "delivery_formats": [
+     ".blend",
+     ".glb",
+     "4K PNG",
+     "MP4"
+    ],
+    "lighting_preset": "studio",
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:22.669297+00:00",
+    "updated_at": "2026-12-05T21:55:22.669297+00:00"
+   },
+   {
+    "id": "8e68f632-2a16-4e52-afea-79051030d1a7",
+    "title": "Verdant Ridge — Terrain Flythrough",
+    "slug": "verdant-ridge-terrain-flythrough",
+    "discipline": "rendering",
+    "category": "environments",
+    "subcategory": null,
+    "aspect_ratio": "16:9",
+    "duration_s": 3.8,
+    "description": "Outdoor 3D landscape study combining sculpted hillside topology, instanced grass clumping, realistic tree canopies and physical daylight atmosphere.",
+    "brief": "Build a natural outdoor terrain backdrop suitable for architectural site context and real-estate flythroughs.",
+    "role": "Terrain sculpting, geometry-node foliage scattering, physical sky shading & camera flythrough",
+    "result": "Photoreal exterior environment base ready for villa and land-development visualization.",
+    "tools": [
+     "Blender",
+     "Geometry Nodes",
+     "Cycles"
+    ],
+    "brand_id": null,
+    "is_featured": true,
+    "is_premium": false,
+    "premium_order": null,
+    "is_xperience_original": false,
+    "sort_order": 6,
+    "published": true,
+    "video_url": "/media/3d-samples/06-realistic-land-flythrough.mp4",
+    "poster_url": "/media/posters/06-realistic-land-flythrough.jpg",
+    "teaser_url": "/media/previews/06-realistic-land-flythrough.mp4",
+    "full_video_url": null,
+    "source_url": "https://drive.google.com/file/d/1nh5xcLIGFyvN8V81IFJ5bbSY-BgLtTLP/view?usp=sharing",
+    "caption": "Photoreal procedural hillside biome with natural foliage scatter and atmospheric sky.",
+    "show_caption": false,
+    "cover_url": null,
+    "og_url": null,
+    "model_glb_url": null,
+    "wireframe_url": null,
+    "clay_url": null,
+    "poly_count": "410,000 instanced",
+    "render_engine": "Blender Cycles",
+    "delivery_formats": [
+     ".blend",
+     ".fbx",
+     "4K MP4"
+    ],
+    "lighting_preset": "daylight",
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:22.669297+00:00",
+    "updated_at": "2026-12-05T21:55:22.669297+00:00"
+   }
+  ],
+  "brands": [
+   {
+    "id": "bb3a6ee0-15d0-44db-94c3-f6722a6d6096",
+    "slug": "xanctum",
+    "name": "Xanctum",
+    "line": "3D brand visuals and commercial product direction",
+    "website": null,
+    "logo_url": null,
+    "sort_order": 1,
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:07.815173+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "id": "b36c18b3-59b2-4980-b681-e0a1781eaf66",
+    "slug": "jobcondi",
+    "name": "Jobcondi",
+    "line": "Motion identity and product launch visuals",
+    "website": null,
+    "logo_url": null,
+    "sort_order": 2,
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:07.815173+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "id": "19b41094-4d0e-454f-a10a-0696a09e2680",
+    "slug": "xpers-streaming",
+    "name": "Xpers Streaming",
+    "line": "3D broadcast motion and launch trailers",
+    "website": null,
+    "logo_url": null,
+    "sort_order": 3,
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:07.815173+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   }
+  ],
+  "section_media": [
+   {
+    "key": "hero",
+    "label": "Hero 3D Backdrop",
+    "prompt": "Dark architectural studio floor with subtle volumetric rim light.",
+    "desktop_url": null,
+    "mobile_url": null,
+    "poster_url": null,
+    "overlay_opacity": 0.6,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "key": "manifesto",
+    "label": "Manifesto",
+    "prompt": "Wireframe geometry dissolving into photoreal lit surfaces.",
+    "desktop_url": null,
+    "mobile_url": null,
+    "poster_url": null,
+    "overlay_opacity": 0.6,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "key": "process",
+    "label": "Process",
+    "prompt": "Clay mesh transitioning through PBR shading into final lit render.",
+    "desktop_url": null,
+    "mobile_url": null,
+    "poster_url": null,
+    "overlay_opacity": 0.6,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "key": "toolkit",
+    "label": "Toolkit",
+    "prompt": "Blender, Cycles and Substance shader spheres rotating in dark studio.",
+    "desktop_url": null,
+    "mobile_url": null,
+    "poster_url": null,
+    "overlay_opacity": 0.6,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "key": "proof",
+    "label": "Proof",
+    "prompt": "Dark luxury architectural interior in soft bokeh.",
+    "desktop_url": null,
+    "mobile_url": null,
+    "poster_url": null,
+    "overlay_opacity": 0.6,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "key": "service-ai-ad",
+    "label": "Service: Product Viz",
+    "prompt": "4K studio product turntable.",
+    "desktop_url": null,
+    "mobile_url": null,
+    "poster_url": null,
+    "overlay_opacity": 0.6,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "key": "service-music",
+    "label": "Service: ArchViz",
+    "prompt": "Warm architectural lighting sweep.",
+    "desktop_url": null,
+    "mobile_url": null,
+    "poster_url": null,
+    "overlay_opacity": 0.6,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "key": "service-social",
+    "label": "Service: CGI Ads",
+    "prompt": "Exploded-view commercial reveal.",
+    "desktop_url": null,
+    "mobile_url": null,
+    "poster_url": null,
+    "overlay_opacity": 0.6,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "key": "service-longform",
+    "label": "Service: Web .GLB / CAD",
+    "prompt": "Wireframe to PBR shaded mesh rotation.",
+    "desktop_url": null,
+    "mobile_url": null,
+    "poster_url": null,
+    "overlay_opacity": 0.6,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "key": "finale",
+    "label": "Finale",
+    "prompt": "Dark studio horizon with subtle volumetric glow.",
+    "desktop_url": null,
+    "mobile_url": null,
+    "poster_url": null,
+    "overlay_opacity": 0.6,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "key": "hero-assembly",
+    "label": "Hero: assembly (8 s, plays as frames)",
+    "prompt": "Daniel assembling from particles of violet and electric-blue light over 8 seconds, scattered at the start, fully formed and still at the end. Camera locked. Left third of frame darker and empty. The last frame must match the first frame of hero-idle.",
+    "desktop_url": null,
+    "mobile_url": null,
+    "poster_url": null,
+    "overlay_opacity": 0.35,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:10.413726+00:00",
+    "updated_at": "2026-12-05T21:55:10.413726+00:00"
+   },
+   {
+    "key": "hero-intro",
+    "label": "Hero film: intro (plays once per visit)",
+    "prompt": "Desktop: hero-intro 16:9 (15.83 s). Mobile: hero-intro-phone-9x16 (15.83 s). Its last frame matches the first frame of the loop (desktop) / the phone idle loop (mobile).",
+    "desktop_url": null,
+    "mobile_url": null,
+    "poster_url": null,
+    "overlay_opacity": 0.2,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:11.868752+00:00",
+    "updated_at": "2026-12-05T21:55:12.680737+00:00"
+   },
+   {
+    "key": "hero-loop",
+    "label": "Hero film: loop (seamless)",
+    "prompt": "Desktop: hero-loop 16:9 (37.08 s, seamless). Mobile: leave empty (phones use the phone idle loop in \"Hero: idle loop\").",
+    "desktop_url": null,
+    "mobile_url": null,
+    "poster_url": null,
+    "overlay_opacity": 0.2,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:11.868752+00:00",
+    "updated_at": "2026-12-05T21:55:12.680737+00:00"
+   },
+   {
+    "key": "hero-idle",
+    "label": "Hero: idle loop (phone file = the hero film's phone loop, 6.92 s)",
+    "prompt": "Mobile: hero-idle-loop-phone-9x16 (6.92 s seamless). This replaces the earlier phone idle file; it follows the phone intro of the hero film. Desktop: keep the current file.",
+    "desktop_url": null,
+    "mobile_url": null,
+    "poster_url": null,
+    "overlay_opacity": 0.35,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:10.413726+00:00",
+    "updated_at": "2026-12-05T21:55:13.487269+00:00"
+   },
+   {
+    "key": "crafts-ai",
+    "label": "Two Crafts: 3D Modeling & Products",
+    "prompt": "Exploded hardware product geometry under cool cyan studio rim lighting.",
+    "desktop_url": "/media/previews/02-aura-x1.mp4",
+    "mobile_url": "/media/previews/02-aura-x1.mp4",
+    "poster_url": "/media/posters/02-aura-x1.jpg",
+    "overlay_opacity": 0.6,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:25.663412+00:00"
+   },
+   {
+    "key": "crafts-editing",
+    "label": "Two Crafts: 3D Environments & CGI",
+    "prompt": "Warm architectural interior and automotive CGI cinematics.",
+    "desktop_url": "/media/previews/03-the-monarch.mp4",
+    "mobile_url": "/media/previews/03-the-monarch.mp4",
+    "poster_url": "/media/posters/03-the-monarch.jpg",
+    "overlay_opacity": 0.6,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:26.122099+00:00"
+   },
+   {
+    "key": "library",
+    "label": "3D Archive",
+    "prompt": "Studio cyclorama grid with floating 3D renders.",
+    "desktop_url": "/media/previews/05-svj-unleashed.mp4",
+    "mobile_url": "/media/previews/05-svj-unleashed.mp4",
+    "poster_url": "/media/posters/05-svj-unleashed.jpg",
+    "overlay_opacity": 0.6,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:26.501226+00:00"
+   },
+   {
+    "key": "premium-intro",
+    "label": "Selected 3D Work",
+    "prompt": "Dark studio cyclorama with dramatic rim lighting.",
+    "desktop_url": "/media/previews/04-lumina-lighting.mp4",
+    "mobile_url": "/media/previews/04-lumina-lighting.mp4",
+    "poster_url": "/media/posters/04-lumina-lighting.jpg",
+    "overlay_opacity": 0.6,
+    "frames": {},
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:26.858624+00:00"
+   }
+  ],
+  "testimonials": [
+   {
+    "id": "f3d27383-b535-4fd0-9792-4ca849141d09",
+    "name": "Tyrone",
+    "role": "Product Lead",
+    "company": "Embedded Supply (Canada)",
+    "brand_id": null,
+    "quote": "Daniel was very professional and knowledgeable. I will definitely be requiring his services in the near future.",
+    "video_url": null,
+    "poster_url": null,
+    "sort_order": 1,
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:25.33022+00:00",
+    "updated_at": "2026-12-05T21:55:25.33022+00:00"
+   },
+   {
+    "id": "c1a73927-3d9e-4a96-9617-6711668c9824",
+    "name": "Emma",
+    "role": "Creative Producer",
+    "company": "Australia",
+    "brand_id": null,
+    "quote": "Fantastic to work with. Took the time to really understand exactly what we wanted.",
+    "video_url": null,
+    "poster_url": null,
+    "sort_order": 2,
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:25.33022+00:00",
+    "updated_at": "2026-12-05T21:55:25.33022+00:00"
+   },
+   {
+    "id": "1ade2e5c-8b03-447b-9d03-ed44eccc271b",
+    "name": "Robert",
+    "role": "Founder",
+    "company": "inBox Multimedia (US)",
+    "brand_id": null,
+    "quote": "The special effects looked great, the products popped on screen, and he listens, turns feedback around fast, and keeps things on brand.",
+    "video_url": null,
+    "poster_url": null,
+    "sort_order": 3,
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:25.33022+00:00",
+    "updated_at": "2026-12-05T21:55:25.33022+00:00"
+   }
+  ],
+  "services": [
+   {
+    "id": "0d13cc7c-53f2-4fb5-9c77-25a3e91976e5",
+    "slug": "product-viz",
+    "title": "3D Product Modeling & 4K Renders",
+    "description": "Photorealistic e-commerce hero stills, exploded hardware views and studio turntable loops built from photos or CAD.",
+    "included": [
+     "Clean quad 3D modeling",
+     "4K PBR shaders & label mapping",
+     "Studio hero stills + transparent PNGs",
+     "Source .blend / .glb / .fbx files"
+    ],
+    "turnaround": "2–4 days",
+    "price_from": "$250",
+    "loop_url": null,
+    "poster_url": null,
+    "sort_order": 1,
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "id": "9a9f24d3-1e26-4251-8043-24417c983c14",
+    "slug": "archviz",
+    "title": "Architectural & Interior Visualization",
+    "description": "Luxury kitchens, villas, exterior elevations and realistic Kelvin lighting demonstrations built from floor plans.",
+    "included": [
+     "Full interior or exterior modeling",
+     "Daylight, dusk & custom Kelvin lighting",
+     "4K architectural stills or walkthroughs",
+     "Material & finish variations"
+    ],
+    "turnaround": "4–7 days",
+    "price_from": "$450",
+    "loop_url": null,
+    "poster_url": null,
+    "sort_order": 2,
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "id": "71e81efb-c305-403c-9039-7213fa3db666",
+    "slug": "cgi-ads",
+    "title": "3D Product Commercials & CGI Ads",
+    "description": "High-impact 15–30s 3D launch commercials, exploded-view reveals and naked-eye LED animations with sound and grade.",
+    "included": [
+     "Storyboard & camera blockout",
+     "3D animation & fluid/particle FX",
+     "Cinema color grade & sound design",
+     "16:9, 9:16 & custom LED exports"
+    ],
+    "turnaround": "5–10 days",
+    "price_from": "$500",
+    "loop_url": null,
+    "poster_url": null,
+    "sort_order": 3,
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "id": "81309bf0-4c03-4588-9161-34e90c56e916",
+    "slug": "web-cad",
+    "title": "Interactive Web .GLB & Print-Ready Assets",
+    "description": "Optimized Draco .GLB models for Three.js/Shopify 3D viewers and watertight manifold .STL models for prototyping.",
+    "included": [
+     "Clean low/mid-poly retopology",
+     "Baked PBR texture maps",
+     "Draco .glb web optimization",
+     "Manifold .stl / .step checks"
+    ],
+    "turnaround": "2–5 days",
+    "price_from": "$200",
+    "loop_url": null,
+    "poster_url": null,
+    "sort_order": 4,
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   }
+  ],
+  "faqs": [
+   {
+    "id": "d3d26924-5e04-4904-b7df-2ee0bfa71ce8",
+    "question": "What do you need from me to start a 3D project?",
+    "answer": "Product photos from a few angles, rough dimensions, label artwork, or 2D floor plans/CAD drawings are all I need to model accurately.",
+    "sort_order": 1,
+    "published": true,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "id": "fc4892e3-ef5d-4760-89be-4d2c10ed4b0e",
+    "question": "Do I receive the 3D source files as well as final renders?",
+    "answer": "Yes. Depending on your project, you receive organized .blend, .fbx, .obj, web-ready .glb, or 3D-printable .stl files alongside 4K stills and MP4s.",
+    "sort_order": 2,
+    "published": true,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "id": "4a97e694-3b35-430f-b072-9bdb62fcf4ac",
+    "question": "How do I know the model is genuine 3D and not AI-generated?",
+    "answer": "Every project goes through a clay and wireframe approval pass first, so you inspect real geometry, scale and camera angles before final rendering.",
+    "sort_order": 3,
+    "published": true,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "id": "1a784d0e-13db-4d1b-bff8-c05f4c6b176b",
+    "question": "How long does a 3D render or commercial take?",
+    "answer": "Product stills and turntables typically ship in 2–4 days; full architectural interiors or 15–30s 3D commercials take 5–10 days.",
+    "sort_order": 4,
+    "published": true,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   },
+   {
+    "id": "e3718c1f-09ec-4e8a-bb98-253ae56582a8",
+    "question": "Can you match exact brand colors, glass, wood or lighting temperatures?",
+    "answer": "Yes. I calibrate shaders to real physical values—including exact Pantone/HEX brand labels and architectural Kelvin lighting profiles (e.g. 2700K–5000K).",
+    "sort_order": 5,
+    "published": true,
+    "created_at": "2026-12-05T21:55:09.064469+00:00",
+    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+   }
+  ],
+  "before_after": [
+   {
+    "id": "cb0c7589-fb29-46eb-85b5-d4a2a1544498",
+    "title": "SVJ Unleashed — Tunnel Shot",
+    "label": "Automotive CGI",
+    "description": "Drag to compare edge topology and structural geometry lines against the final Cycles tunnel render.",
+    "before_url": "/media/breakdowns/05-svj-unleashed-wire.jpg",
+    "after_url": "/media/breakdowns/05-svj-unleashed-final.jpg",
+    "poster_url": "/media/breakdowns/05-svj-unleashed-final.jpg",
+    "sort_order": 1,
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:24.508318+00:00",
+    "updated_at": "2026-12-05T21:55:24.508318+00:00"
+   },
+   {
+    "id": "3cbee3a6-f941-4856-b29a-82a1657f27c2",
+    "title": "THE MONARCH — Bespoke Kitchen",
+    "label": "ArchViz Interior",
+    "description": "Clean architectural cabinetry, marble island geometry and fixture layout transformed with warm walnut and pendant glow.",
+    "before_url": "/media/breakdowns/03-the-monarch-wire.jpg",
+    "after_url": "/media/breakdowns/03-the-monarch-final.jpg",
+    "poster_url": "/media/breakdowns/03-the-monarch-final.jpg",
+    "sort_order": 2,
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:24.508318+00:00",
+    "updated_at": "2026-12-05T21:55:24.508318+00:00"
+   },
+   {
+    "id": "e761cb46-3a72-4371-b660-2756c990224b",
+    "title": "LUMINA — 2700K Lighting Profile",
+    "label": "Lighting Study",
+    "description": "Scene geometry and fluted millwork structure versus calibrated 2700K Dinner Mode photometric lighting.",
+    "before_url": "/media/breakdowns/04-lumina-lighting-wire.jpg",
+    "after_url": "/media/breakdowns/04-lumina-lighting-final.jpg",
+    "poster_url": "/media/breakdowns/04-lumina-lighting-final.jpg",
+    "sort_order": 3,
+    "published": true,
+    "media_status": "published",
+    "media_synced_at": null,
+    "created_at": "2026-12-05T21:55:24.508318+00:00",
+    "updated_at": "2026-12-05T21:55:24.508318+00:00"
+   }
+  ]
+ }
+}

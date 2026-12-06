@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-06T08:36:08.137Z",
+ "generated_at": "2026-12-06T09:04:22.313Z",
  "maintenance": {
   "enabled": false,
   "message": null
@@ -153,7 +153,7 @@
      "headline": "Mesh in. Photoreal out."
     }
    },
-   "updated_at": "2026-12-05T21:55:27.219537+00:00",
+   "updated_at": "2026-12-06T09:03:56.422351+00:00",
    "layout": {},
    "hero_cues": {
     "loop": {

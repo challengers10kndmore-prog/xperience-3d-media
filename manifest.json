@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-05T22:01:55.213Z",
+ "generated_at": "2026-12-06T08:36:08.137Z",
  "maintenance": {
   "enabled": false,
   "message": null
@@ -459,7 +459,7 @@
     "is_xperience_original": true,
     "sort_order": 1,
     "published": true,
-    "video_url": "/media/3d-samples/05-svj-unleashed.mp4",
+    "video_url": "/media/web-films/05-svj-unleashed.mp4",
     "poster_url": "/media/posters/05-svj-unleashed.jpg",
     "teaser_url": "/media/previews/05-svj-unleashed.mp4",
     "full_video_url": null,
@@ -483,7 +483,7 @@
     "media_status": "published",
     "media_synced_at": null,
     "created_at": "2026-12-05T21:55:22.669297+00:00",
-    "updated_at": "2026-12-05T21:55:22.669297+00:00"
+    "updated_at": "2026-12-06T08:31:36.26988+00:00"
    },
    {
     "id": "233c8893-a7ab-4678-99a8-64ccd10a3641",
@@ -511,7 +511,7 @@
     "is_xperience_original": true,
     "sort_order": 2,
     "published": true,
-    "video_url": "/media/3d-samples/02-aura-x1.mp4",
+    "video_url": "/media/web-films/02-aura-x1.mp4",
     "poster_url": "/media/posters/02-aura-x1.jpg",
     "teaser_url": "/media/previews/02-aura-x1.mp4",
     "full_video_url": null,
@@ -536,7 +536,7 @@
     "media_status": "published",
     "media_synced_at": null,
     "created_at": "2026-12-05T21:55:22.669297+00:00",
-    "updated_at": "2026-12-05T21:55:22.669297+00:00"
+    "updated_at": "2026-12-06T08:31:38.079296+00:00"
    },
    {
     "id": "ba76cf08-b98b-459e-87ed-6e04e2a523a0",
@@ -564,7 +564,7 @@
     "is_xperience_original": false,
     "sort_order": 3,
     "published": true,
-    "video_url": "/media/3d-samples/03-the-monarch.mp4",
+    "video_url": "/media/web-films/03-the-monarch.mp4",
     "poster_url": "/media/posters/03-the-monarch.jpg",
     "teaser_url": "/media/previews/03-the-monarch.mp4",
     "full_video_url": null,
@@ -588,7 +588,7 @@
     "media_status": "published",
     "media_synced_at": null,
     "created_at": "2026-12-05T21:55:22.669297+00:00",
-    "updated_at": "2026-12-05T21:55:22.669297+00:00"
+    "updated_at": "2026-12-06T08:31:38.442034+00:00"
    },
    {
     "id": "b9b1ca3d-629c-4a28-9d26-d1d77aa3bfcf",
@@ -615,7 +615,7 @@
     "is_xperience_original": true,
     "sort_order": 4,
     "published": true,
-    "video_url": "/media/3d-samples/04-lumina-lighting.mp4",
+    "video_url": "/media/web-films/04-lumina-lighting.mp4",
     "poster_url": "/media/posters/04-lumina-lighting.jpg",
     "teaser_url": "/media/previews/04-lumina-lighting.mp4",
     "full_video_url": null,
@@ -638,7 +638,7 @@
     "media_status": "published",
     "media_synced_at": null,
     "created_at": "2026-12-05T21:55:22.669297+00:00",
-    "updated_at": "2026-12-05T21:55:22.669297+00:00"
+    "updated_at": "2026-12-06T08:31:38.82414+00:00"
    },
    {
     "id": "56826fae-aed1-4957-83c1-cd2f04212c75",
@@ -665,7 +665,7 @@
     "is_xperience_original": true,
     "sort_order": 5,
     "published": true,
-    "video_url": "/media/3d-samples/01-noir-perfume.mp4",
+    "video_url": "/media/web-films/01-noir-perfume.mp4",
     "poster_url": "/media/posters/01-noir-perfume.jpg",
     "teaser_url": "/media/previews/01-noir-perfume.mp4",
     "full_video_url": null,
@@ -689,7 +689,7 @@
     "media_status": "published",
     "media_synced_at": null,
     "created_at": "2026-12-05T21:55:22.669297+00:00",
-    "updated_at": "2026-12-05T21:55:22.669297+00:00"
+    "updated_at": "2026-12-06T08:31:39.174201+00:00"
    },
    {
     "id": "8e68f632-2a16-4e52-afea-79051030d1a7",
@@ -716,7 +716,7 @@
     "is_xperience_original": false,
     "sort_order": 6,
     "published": true,
-    "video_url": "/media/3d-samples/06-realistic-land-flythrough.mp4",
+    "video_url": "/media/web-films/06-realistic-land-flythrough.mp4",
     "poster_url": "/media/posters/06-realistic-land-flythrough.jpg",
     "teaser_url": "/media/previews/06-realistic-land-flythrough.mp4",
     "full_video_url": null,
@@ -739,7 +739,7 @@
     "media_status": "published",
     "media_synced_at": null,
     "created_at": "2026-12-05T21:55:22.669297+00:00",
-    "updated_at": "2026-12-05T21:55:22.669297+00:00"
+    "updated_at": "2026-12-06T08:31:39.529008+00:00"
    }
   ],
   "brands": [

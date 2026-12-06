@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-06T09:04:47.092Z",
+ "generated_at": "2026-12-06T10:59:10.242Z",
  "maintenance": {
   "enabled": false,
   "message": null
@@ -146,14 +146,14 @@
      "headline": "3D production offers."
     },
     "manifesto": {
-     "text": "A 3D render is only as strong as its geometry.\nLighting exposes every shortcut.\nMaterials decide whether buyers believe it.\nClean topology underneath. Photoreal cinema on top.\nThis is Xperience 3D."
+     "text": "A 3D render is only as strong as its geometry.\nLighting exposes every shortcut.\nMaterials decide whether buyers believe it.\nThe mesh, the light, the frame that lands.\nModeled in quads. Lit by physics. Rendered to sell.\nThis is Xperience 3D."
     },
     "beforeAfter": {
      "sub": "Drag across to compare underlying geometry and edge topology against the final lit 4K render.",
      "headline": "Mesh in. Photoreal out."
     }
    },
-   "updated_at": "2026-12-06T09:03:56.422351+00:00",
+   "updated_at": "2026-12-06T10:20:49.158173+00:00",
    "layout": {},
    "hero_cues": {
     "loop": {

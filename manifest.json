@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-06T10:59:10.242Z",
+ "generated_at": "2026-12-06T13:06:28.796Z",
  "maintenance": {
   "enabled": false,
   "message": null
@@ -1122,14 +1122,14 @@
     ],
     "turnaround": "2–4 days",
     "price_from": "$250",
-    "loop_url": null,
-    "poster_url": null,
+    "loop_url": "/media/previews/01-noir-perfume.mp4",
+    "poster_url": "/media/posters/01-noir-perfume.jpg",
     "sort_order": 1,
     "published": true,
     "media_status": "published",
     "media_synced_at": null,
     "created_at": "2026-12-05T21:55:09.064469+00:00",
-    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+    "updated_at": "2026-12-06T12:30:14.574149+00:00"
    },
    {
     "id": "9a9f24d3-1e26-4251-8043-24417c983c14",
@@ -1144,14 +1144,14 @@
     ],
     "turnaround": "4–7 days",
     "price_from": "$450",
-    "loop_url": null,
-    "poster_url": null,
+    "loop_url": "/media/previews/03-the-monarch.mp4",
+    "poster_url": "/media/posters/03-the-monarch.jpg",
     "sort_order": 2,
     "published": true,
     "media_status": "published",
     "media_synced_at": null,
     "created_at": "2026-12-05T21:55:09.064469+00:00",
-    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+    "updated_at": "2026-12-06T12:30:28.787939+00:00"
    },
    {
     "id": "71e81efb-c305-403c-9039-7213fa3db666",
@@ -1166,14 +1166,14 @@
     ],
     "turnaround": "5–10 days",
     "price_from": "$500",
-    "loop_url": null,
-    "poster_url": null,
+    "loop_url": "/media/previews/05-svj-unleashed.mp4",
+    "poster_url": "/media/posters/05-svj-unleashed.jpg",
     "sort_order": 3,
     "published": true,
     "media_status": "published",
     "media_synced_at": null,
     "created_at": "2026-12-05T21:55:09.064469+00:00",
-    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+    "updated_at": "2026-12-06T12:30:32.245873+00:00"
    },
    {
     "id": "81309bf0-4c03-4588-9161-34e90c56e916",
@@ -1188,14 +1188,14 @@
     ],
     "turnaround": "2–5 days",
     "price_from": "$200",
-    "loop_url": null,
-    "poster_url": null,
+    "loop_url": "/media/previews/02-aura-x1.mp4",
+    "poster_url": "/media/posters/02-aura-x1.jpg",
     "sort_order": 4,
     "published": true,
     "media_status": "published",
     "media_synced_at": null,
     "created_at": "2026-12-05T21:55:09.064469+00:00",
-    "updated_at": "2026-12-05T21:55:07.815173+00:00"
+    "updated_at": "2026-12-06T12:30:32.664471+00:00"
    }
   ],
   "faqs": [
